@@ -28651,3 +28651,38 @@ sifra,tip,stanica,datum_vrijeme,T,RR,vjetar,smjer_kod,udar,insolacija,pritisak
 02VELK30,klimatološka,Velika,21.12.2026 19:00,5.11,,,,,,
 02VELM20,klimatološka,Velimlje,21.12.2026 19:00,5.40,0.08,2.40,14,7.00,,
 02VIRP20,klimatološka,Virpazar,21.12.2026 19:00,11.20,0.54,,,,,
+02BAR010,glavna,Bar,22.12.2026 01:40,12.40,0.00,4.50,12,,0.4,1005.6
+02BERA20,glavna,Berane,22.12.2026 01:00,4.92,0.00,0.90,10,2.80,,925.33
+02CTNJ10,glavna,Cetinje,22.12.2026 01:40,6.60,0.32,0.30,26,,0.5,932.0
+02HNOV10,glavna,Herceg Novi,22.12.2026 01:40,12.40,0.00,0.30,2,,0.0,1000.5
+02KOLS10,glavna,Kolašin,22.12.2026 01:40,4.90,0.07,0.50,18,,0.0,898.2
+02NIKS10,glavna,Nikšić,22.12.2026 01:40,6.60,0.06,4.10,16,,0.2,930.9
+02PDGR10,glavna,Podgorica,22.12.2026 01:40,10.40,0.00,1.40,22,,0.3,999.9
+02PLJV10,glavna,Pljevlja,22.12.2026 01:40,4.30,0.00,0.70,2,,0.2,914.7
+02ULCN10,glavna,Ulcinj,22.12.2026 01:40,11.60,0.10,3.70,10,,0.0,1006.3
+02ZBLJ10,glavna,Žabljak,22.12.2026 01:40,2.30,0.00,2.20,12,,0.2,842.2
+02BIST20,klimatološka,Bistrica,22.12.2026 01:00,5.60,0.00,1.20,16,1.90,,
+02BOAN30,klimatološka,Boan,22.12.2026 01:00,3.90,,,,,,
+02BPLJ20,klimatološka,Bijelo Polje,22.12.2026 01:00,4.56,,,,,,
+02BUDV20,klimatološka,Budva,22.12.2026 01:00,11.90,,,,,,
+02CRKV30,klimatološka,Crkvice,22.12.2026 01:00,6.21,,,,,,
+02DANL20,klimatološka,Danilovgrad,22.12.2026 01:00,9.80,0.79,,,,,
+02GOBU30,klimatološka,Gornja Bukovica,22.12.2026 01:00,2.11,,,,,,
+02GRAD30,klimatološka,Gradac,22.12.2026 01:00,4.19,,,,,,
+02IVKO30,klimatološka,Ivanova korita,22.12.2026 01:00,2.71,0.36,,,,,
+02KOSA30,klimatološka,Kosanica,22.12.2026 01:00,2.65,,,,,,
+02KOVR30,klimatološka,Kovren,22.12.2026 01:00,3.73,0.00,,,,,
+02LKOT20,klimatološka,Luka Kotor,22.12.2026 01:16,13.40,,4.00,,6.70,,
+02MAMO30,klimatološka,Manastir Morača,22.12.2026 01:00,7.33,0.00,,,,,
+02MATE30,klimatološka,Matesevo,22.12.2026 01:00,2.62,0.00,,,,,
+02MOKR30,klimatološka,Mokro,22.12.2026 01:00,3.88,,,,,,
+02NJGV30,klimatološka,Njegovuđa,22.12.2026 01:00,2.85,,,,,,
+02PLZN20,klimatološka,Pluzine,22.12.2026 00:00,4.27,0.00,1.20,18,2.50,,
+02POSC30,klimatološka,Pošćenje,22.12.2026 01:00,3.59,,,,,,
+02SCPO30,klimatološka,Šćepan Polje,22.12.2026 01:00,6.00,,,,,,
+02STAB30,klimatološka,Stabna,22.12.2026 01:00,4.42,,,,,,
+02STIT30,klimatološka,Štitarica,22.12.2026 01:00,6.15,,,,,,
+02UBLI20,klimatološka,Ubli,22.12.2026 01:00,8.71,,,,,,
+02VELK30,klimatološka,Velika,22.12.2026 01:00,2.90,,,,,,
+02VELM20,klimatološka,Velimlje,22.12.2026 01:00,6.00,0.00,3.00,12,7.10,,
+02VIRP20,klimatološka,Virpazar,22.12.2026 01:00,10.90,1.31,,,,,
